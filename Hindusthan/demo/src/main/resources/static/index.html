@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance</title>
+</head>
+<body>
+
+<h2>Attendance Form</h2>
+
+<input type="text" id="rollNumber" placeholder="Roll Number"><br><br>
+<input type="text" id="studentName" placeholder="Student Name"><br><br>
+<input type="text" id="name" placeholder="Name"><br><br>
+
+<select id="status">
+    <option value="Present">Present</option>
+    <option value="Absent">Absent</option>
+</select><br><br>
+
+<!-- LIVE CAMERA -->
+<h3>Live Photo</h3>
+<video id="video" width="300" height="220" autoplay></video><br>
+<button type="button" onclick="capturePhoto()">Capture Photo</button><br><br>
+
+<canvas id="photoCanvas" width="300" height="220"
+        style="border:1px solid black;"></canvas><br><br>
+
+<!-- ON-SPOT SIGNATURE -->
+<h3>Signature</h3>
+<canvas id="signature" width="300" height="150"
+        style="border:1px solid black;"></canvas><br><br>
+
+<button type="button" onclick="addAttendance()">Submit</button>
+
+<h3>Attendance List</h3>
+<ul id="list"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
